@@ -164,7 +164,7 @@ test('localized pages cover all five routes, preserve locale navigation and incl
  for (const [dir, lang] of [['en', 'en-US'], ['es', 'es-419']]) {
   for (const page of pages) {
    const html = read(`${dir}/${page}`);
-   assert.doesNotMatch(html, /[ \\t]+$/m, `${dir}/${page}: trailing whitespace`);
+   assert.doesNotMatch(html, /[ \t]+$/m, `${dir}/${page}: trailing whitespace`);
    assert.match(html, new RegExp(`<html lang="${lang}"`));
    assert.match(html, /<base href="\.\.\/">/);
    assert.ok(html.includes(`data-language="${lang}"`));
