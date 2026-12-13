@@ -17,7 +17,7 @@ test('static build is repeatable and all pages share the same footer', () => {
     assert.equal((html.match(/<header class="site-header"/g) || []).length, 1);
     assert.equal((html.match(/<footer class="footer-section"/g) || []).length, 1);
     assert.equal(footer(html), footer(first[0]));
-    const footerLinks = [...footer(html).matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\\s*<span class="cb-label">([^<]+)<\\/span>/g)];
+    const footerLinks = [...footer(html).matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\s*<span class="cb-label">([^<]+)<\/span>/g)];
     assert.deepEqual(footerLinks.map(([, href, label]) => ({ href, label })), [
       { href: 'https://wa.me/5541992239298', label: 'WhatsApp' },
       { href: 'https://www.linkedin.com/in/gabriele-pedro-05165b13a/', label: 'Linkedin' },
