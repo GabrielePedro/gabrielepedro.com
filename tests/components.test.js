@@ -137,6 +137,22 @@ test('related cases exclude the current case and use the right summaries in the 
   }
   assert.doesNotMatch(read('index.html'), /class="related-cases"/);
 });
+test('home contact buttons are generated once with valid destinations', () => {
+  build();
+  const home = read('index.html');
+  const start = home.indexOf('<div class="contact-buttons">');
+  const end = home.indexOf('</section>', start);
+  assert.ok(start >= 0 && end > start, 'home contact section exists');
+  const block = home.slice(start, end);
+  const links = [...block.matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\\s*<span class="cb-label">([^<]+)<\\/span>/g)];
+  assert.deepEqual(links.map(([, href, label]) => ({ href, label })), [
+    { href: 'https://www.linkedin.com/in/gabriele-pedro-05165b13a/', label: 'Linkedin' },
+    { href: 'https://github.com/GabrielePedro/', label: 'GitHub' },
+    { href: 'https://medium.com/@gabrielepedro', label: 'Medium' }
+  ]);
+  assert.doesNotMatch(block, /href="(?:undefined|hhttps?:)/);
+});
+
 test('localized pages cover all five routes, preserve locale navigation and include translated metadata', () => {
  build();
  for (const [dir, lang] of [['en', 'en-US'], ['es', 'es-419']]) {
@@ -156,7 +172,7 @@ test('localized pages cover all five routes, preserve locale navigation and incl
   }
  }
  assert.match(read('en/index.html').replace(/<[^>]+>/g, '').replace(/\s+/g, ' '), /people and businesses/);
- assert.match(read('es/index.html'), /personas y negocios/);
+ assert.match(read('es/index.html'), /Mi experiencia combina/);
  assert.match(read('en/index.html'), /class="current-language"[^>]*>English/);
  assert.match(read('es/index.html'), /class="current-language"[^>]*>Español/);
 });
