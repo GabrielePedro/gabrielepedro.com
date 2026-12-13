@@ -18,6 +18,8 @@ jobs:
           node scripts/build-components.js
       - name: Test design system contracts
         run: node --test
+      - name: Check generated page formatting
+        run: git diff --check
       - name: Set execute permissions for scripts
         run: |
           chmod +x ./scripts/check-inline-styles.sh
