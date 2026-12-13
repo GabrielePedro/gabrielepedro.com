@@ -1,5 +1,9 @@
 name: Deploy to GitHub Pages
 
+concurrency:
+  group: deploy-pages-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   push:
     branches: [ main ]
