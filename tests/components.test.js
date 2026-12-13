@@ -144,7 +144,7 @@ test('home contact buttons are generated once with valid destinations', () => {
   const end = home.indexOf('</section>', start);
   assert.ok(start >= 0 && end > start, 'home contact section exists');
   const block = home.slice(start, end);
-  const links = [...block.matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\\s*<span class="cb-label">([^<]+)<\\/span>/g)];
+  const links = [...block.matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\s*<span class="cb-label">([^<]+)<\/span>/g)];
   assert.deepEqual(links.map(([, href, label]) => ({ href, label })), [
     { href: 'https://www.linkedin.com/in/gabriele-pedro-05165b13a/', label: 'Linkedin' },
     { href: 'https://github.com/GabrielePedro/', label: 'GitHub' },
