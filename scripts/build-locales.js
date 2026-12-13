@@ -54,6 +54,7 @@ function buildLocales(pages) {
    }
    html = html.replace(/(<span class="current-language"[^>]*>).*?(<\/span>)/, (_, open, close) => open + (locale.lang === 'en-US' ? 'English' : 'Español') + close);
    html = html.replace('</head>', seo(page,locale)+'\n</head>').replace(/<head>/,'<head>\n<base href="../">');
+   html = html.replace(/[ \t]+$/gm, '');
    const out = path.join(root,locale.dir,page);
    fs.mkdirSync(path.dirname(out),{recursive:true});
    if (!fs.existsSync(out) || fs.readFileSync(out,'utf8') !== html) fs.writeFileSync(out,html);
