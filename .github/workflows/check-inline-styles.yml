@@ -12,10 +12,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Generate shared components and localized pages
+      - name: Validate source formatting and generate site
         run: |
-          node scripts/build-components.js
           git diff --check
+          node scripts/build-components.js
       - name: Test design system contracts
         run: node --test
       - name: Set execute permissions for scripts
