@@ -17,6 +17,12 @@ test('static build is repeatable and all pages share the same footer', () => {
     assert.equal((html.match(/<header class="site-header"/g) || []).length, 1);
     assert.equal((html.match(/<footer class="footer-section"/g) || []).length, 1);
     assert.equal(footer(html), footer(first[0]));
+    const footerLinks = [...footer(html).matchAll(/<a class="cb-link" href="([^"]+)"[^>]*>\\s*<span class="cb-label">([^<]+)<\\/span>/g)];
+    assert.deepEqual(footerLinks.map(([, href, label]) => ({ href, label })), [
+      { href: 'https://wa.me/5541992239298', label: 'WhatsApp' },
+      { href: 'https://www.linkedin.com/in/gabriele-pedro-05165b13a/', label: 'Linkedin' },
+      { href: 'mailto:gabriele.oli.pedro@gmail.com', label: 'gabriele.oli.pedro@gmail.com' }
+    ]);
     const nav = html.match(/<nav class="header-nav"[\s\S]*?<\/nav>/)[0];
     assert.match(nav, /href="case-b3.html"/);
     assert.deepEqual([...nav.matchAll(/href="([^"]+)"/g)].map(m => m[1]), ['case-mercadopago.html', 'case-b3.html', 'case-atlas.html']);
@@ -158,6 +164,7 @@ test('localized pages cover all five routes, preserve locale navigation and incl
  for (const [dir, lang] of [['en', 'en-US'], ['es', 'es-419']]) {
   for (const page of pages) {
    const html = read(`${dir}/${page}`);
+   assert.doesNotMatch(html, /[ \\t]+$/m, `${dir}/${page}: trailing whitespace`);
    assert.match(html, new RegExp(`<html lang="${lang}"`));
    assert.match(html, /<base href="\.\.\/">/);
    assert.ok(html.includes(`data-language="${lang}"`));
