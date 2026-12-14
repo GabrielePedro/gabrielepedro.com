@@ -48,7 +48,7 @@ function buildLocales(pages) {
    }).join('');
    if (locale.lang === 'en-US' && page === 'index.html') {
     // Match the six lines approved for the English home banner.
-    const lines = ['Product Designer,', 'creating experiences', 'for 6+ years that', 'deliver value for', 'people and', 'businesses'];
+    const lines = ['AI Product Designer', 'from strategy to', 'building digital products', 'with context!'];
     html = html.replace(/<h1 class="hero-lines">[\s\S]*?<\/h1>/,
       '<h1 class="hero-lines">' + lines.map(line => `<span class="hero-line">${line}</span>`).join('\n') + '</h1>');
    }
