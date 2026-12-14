@@ -47,8 +47,8 @@ function buildLocales(pages) {
     return skip ? token : translate(token);
    }).join('');
    if (locale.lang === 'en-US' && page === 'index.html') {
-    // Match the six lines approved for the English home banner.
-    const lines = ['AI Product Designer', 'from strategy to', 'building digital products', 'with context!'];
+    // Match the five approved lines for the English home banner.
+    const lines = ['AI Product Designer', 'from strategy', 'to building', 'digital products', 'with context!'];
     html = html.replace(/<h1 class="hero-lines">[\s\S]*?<\/h1>/,
       '<h1 class="hero-lines">' + lines.map(line => `<span class="hero-line">${line}</span>`).join('\n') + '</h1>');
    }
