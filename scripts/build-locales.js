@@ -52,6 +52,12 @@ function buildLocales(pages) {
     html = html.replace(/<h1 class="hero-lines">[\s\S]*?<\/h1>/,
       '<h1 class="hero-lines">' + lines.map(line => `<span class="hero-line">${line}</span>`).join('\n') + '</h1>');
    }
+   if (locale.lang === 'es-419' && page === 'index.html') {
+    // Keep the approved Spanish home-banner line breaks.
+    const lines = ['Diseñadora de', 'Productos con IA,', 'de la estrategia a la', 'construcción de', 'productos digitales', '¡con contexto!'];
+    html = html.replace(/<h1 class="hero-lines">[\s\S]*?<\/h1>/,
+      '<h1 class="hero-lines">' + lines.map(line => `<span class="hero-line">${line}</span>`).join('\n') + '</h1>');
+   }
    html = html.replace(/(<span class="current-language"[^>]*>).*?(<\/span>)/, (_, open, close) => open + (locale.lang === 'en-US' ? 'English' : 'Español') + close);
    html = html.replace('</head>', seo(page,locale)+'\n</head>').replace(/<head>/,'<head>\n<base href="../">');
    html = html.replace(/[ \t]+$/gm, '');
