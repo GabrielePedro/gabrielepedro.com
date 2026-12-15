@@ -268,7 +268,7 @@ test('public image sitemap uses the custom domain and leaves unlisted cases unin
  const sitemap = read('sitemap.xml');
  assert.equal((sitemap.match(/<url>/g) || []).length, pages.length * 3);
  assert.match(sitemap, /xmlns:image="http:\/\/www.google.com\/schemas\/sitemap-image\/1.1"/);
- assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/Gabriele_Pedro_Product_Designer.webp<\/image:loc>/);
+ assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/Gabriele_Pedro_Product_Designer.png<\/image:loc>/);
  assert.doesNotMatch(sitemap, /\/v2\/|github\.io|contact\.html/);
  assert.match(read('robots.txt'), /Sitemap: https:\/\/gabrielepedro.com\/sitemap.xml/);
  for (const dir of ['', 'en/', 'es/']) {
