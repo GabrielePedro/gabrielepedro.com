@@ -178,7 +178,7 @@ test('localized pages cover all five routes, preserve locale navigation and incl
    for (const [, src] of html.matchAll(/(?:src|href)="((?:assets|styles|scripts)\/[^"?#]+)/g)) assert.ok(fs.existsSync(path.join(root,src)), src);
   }
  }
- assert.match(read('en/index.html').replace(/<[^>]+>/g, '').replace(/\s+/g, ' '), /AI Product Designer from strategy to building digital products with context!/);
+ assert.match(read('en/index.html').replace(/<[^>]+>/g, '').replace(/\s+/g, ' '), /AI Product Designer, from strategy to building digital products with context!/);
  assert.match(read('es/index.html'), /Mi experiencia combina/);
  assert.match(read('en/index.html'), /class="current-language"[^>]*>English/);
  assert.match(read('es/index.html'), /class="current-language"[^>]*>Español/);
@@ -231,7 +231,7 @@ test('English banner uses approved lines and locales use the custom SEO domain a
  build();
  const banner = read('en/index.html').match(/<h1 class="hero-lines">([\s\S]*?)<\/h1>/)[1];
  assert.deepEqual([...banner.matchAll(/class="hero-line">([^<]+)/g)].map(match => match[1]),
-  ['AI Product Designer', 'from strategy', 'to building', 'digital products', 'with context!']);
+  ['AI Product Designer,', 'from strategy', 'to building', 'digital products', 'with context!']);
  for (const dir of ['', 'en/', 'es/']) for (const page of pages) {
   const html = read(dir + page);
   assert.deepEqual([...html.matchAll(/data-language="([^"]+)"/g)].map(match => match[1]), ['en-US','es-419','pt-BR']);
@@ -268,7 +268,7 @@ test('public image sitemap uses the custom domain and leaves unlisted cases unin
  const sitemap = read('sitemap.xml');
  assert.equal((sitemap.match(/<url>/g) || []).length, pages.length * 3);
  assert.match(sitemap, /xmlns:image="http:\/\/www.google.com\/schemas\/sitemap-image\/1.1"/);
- assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/Gabriele_Pedro_Product_Designer.webp<\/image:loc>/);
+ assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/Gabriele_Pedro_Product_Designer.png<\/image:loc>/);
  assert.doesNotMatch(sitemap, /\/v2\/|github\.io|contact\.html/);
  assert.match(read('robots.txt'), /Sitemap: https:\/\/gabrielepedro.com\/sitemap.xml/);
  for (const dir of ['', 'en/', 'es/']) {
