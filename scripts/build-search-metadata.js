@@ -6,11 +6,11 @@ const site = 'https://gabrielepedro.com/';
 const decode = text => text.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 const escape = text => text.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const images = {
- 'index.html':'assets/images/Gabriele_Pedro_Product_Designer.png',
- 'case-atlas.html':'assets/images/case-images/UX-Atlas.png',
- 'case-b3.html':'assets/images/case-images/UX-B3.png',
- 'case-mercadopago.html':'assets/images/case-images/UX-Mercado-Pago.png',
- 'case-yampi.html':'assets/images/case-images/UX-Yampi.png'
+ 'index.html':'assets/images/gabriele_pedro_product_designer.png',
+ 'case-atlas.html':'assets/images/case-images/ux-atlas.png',
+ 'case-b3.html':'assets/images/case-images/ux-b3.png',
+ 'case-mercadopago.html':'assets/images/case-images/ux-mercado-pago.png',
+ 'case-yampi.html':'assets/images/case-images/ux-yampi.png'
 };
 function buildSearchMetadata(pages) {
  for (const locale of [{dir:'',lang:'pt-BR'}, {dir:'en/',lang:'en-US'}, {dir:'es/',lang:'es-419'}]) for (const page of pages) {
