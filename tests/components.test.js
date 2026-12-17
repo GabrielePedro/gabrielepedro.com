@@ -91,7 +91,7 @@ test('B3 uses its supplied case content, four full-resolution panels and request
  const main = read('case-b3.html').match(/<main[\s\S]*?<\/main>/)[0];
  for (const copy of ['- 32% de abandono', '−41% de cancelamentos', '−27% no tempo', '−35% nos erros', '15 gravações de sessão', 'Analytics', '2025–2026']) assert.ok(main.includes(copy), copy);
  const cards = [...main.matchAll(/<li class="b3-result-card">[\s\S]*?<\/li>/g)].map(m => m[0]);
- const icons = ['Atlas/festa.png', 'Mercado-Pago/09-Gabriele-Pedro-Mercado_pago.png', 'Atlas/reducao.png', 'Atlas/NPS.png'];
+ const icons = ['Atlas/festa.png', 'Mercado-Pago/09-gabriele-pedro-mercado_pago.png', 'Atlas/reducao.png', 'Atlas/nps.png'];
  assert.equal(cards.length, 4);
  cards.forEach((card, i) => assert.ok(card.includes(icons[i])));
  assert.equal((main.match(/width="4560" height="3200"/g) || []).length, 4);
