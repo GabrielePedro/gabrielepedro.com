@@ -91,7 +91,7 @@ test('B3 uses its supplied case content, four full-resolution panels and request
  const main = read('case-b3.html').match(/<main[\s\S]*?<\/main>/)[0];
  for (const copy of ['- 32% de abandono', '−41% de cancelamentos', '−27% no tempo', '−35% nos erros', '15 gravações de sessão', 'Analytics', '2025–2026']) assert.ok(main.includes(copy), copy);
  const cards = [...main.matchAll(/<li class="b3-result-card">[\s\S]*?<\/li>/g)].map(m => m[0]);
- const icons = ['Atlas/festa.png', 'Mercado-Pago/09-Gabriele-Pedro-Mercado_pago.png', 'Atlas/reducao.png', 'Atlas/NPS.png'];
+ const icons = ['Atlas/festa.png', 'Mercado-Pago/09-gabriele-pedro-mercado_pago.png', 'Atlas/reducao.png', 'Atlas/nps.png'];
  assert.equal(cards.length, 4);
  cards.forEach((card, i) => assert.ok(card.includes(icons[i])));
  assert.equal((main.match(/width="4560" height="3200"/g) || []).length, 4);
@@ -268,7 +268,7 @@ test('public image sitemap uses the custom domain and leaves unlisted cases unin
  const sitemap = read('sitemap.xml');
  assert.equal((sitemap.match(/<url>/g) || []).length, pages.length * 3);
  assert.match(sitemap, /xmlns:image="http:\/\/www.google.com\/schemas\/sitemap-image\/1.1"/);
- assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/Gabriele_Pedro_Product_Designer.png<\/image:loc>/);
+ assert.match(sitemap, /<image:loc>https:\/\/gabrielepedro.com\/assets\/images\/gabriele_pedro_product_designer.png<\/image:loc>/);
  assert.doesNotMatch(sitemap, /\/v2\/|github\.io|contact\.html/);
  assert.match(read('robots.txt'), /Sitemap: https:\/\/gabrielepedro.com\/sitemap.xml/);
  for (const dir of ['', 'en/', 'es/']) {
