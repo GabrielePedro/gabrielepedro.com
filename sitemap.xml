@@ -2,146 +2,152 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gabrielepedro.com/index.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Gabriele_Pedro_Product_Designer.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Mercado-Pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-B3.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Atlas.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Pesquisa-Estrategia.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Design-centrado-no-usuario.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Entrega-com-contexto.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Yampi.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Vega_Feedback.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/gabriele_pedro_product_designer.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-mercado-pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-b3.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-atlas.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/pesquisa-estrategia.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/design-centrado-no-usuario.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/entrega-com-contexto.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-yampi.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-vega_feedback.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/case-atlas.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-03.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-03.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-05.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/case-b3.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/case-yampi.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-Gabriele-Pedro-Graficos-banner.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-Gabriele-Pedro-Graficos-receita.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-Gabriele-Pedro-Graficos-Fique-de-olho.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-Gabriele-Pedro-Graficos-Solucao.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-gabriele-pedro-graficos-banner.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-gabriele-pedro-graficos-receita.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-gabriele-pedro-graficos-fique-de-olho.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-gabriele-pedro-graficos-solucao.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/case-mercadopago.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-Gabriele-Pedro-Mercado_pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-gabriele-pedro-mercado_pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-07.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/en/index.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Gabriele_Pedro_Product_Designer.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Mercado-Pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-B3.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Atlas.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Pesquisa-Estrategia.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Design-centrado-no-usuario.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Entrega-com-contexto.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Yampi.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Vega_Feedback.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/gabriele_pedro_product_designer.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-mercado-pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-b3.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-atlas.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/pesquisa-estrategia.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/design-centrado-no-usuario.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/entrega-com-contexto.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-yampi.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-vega_feedback.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/en/case-atlas.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-03.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-03.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-05.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/en/case-b3.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/en/case-yampi.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-Gabriele-Pedro-Graficos-banner.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-Gabriele-Pedro-Graficos-receita.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-Gabriele-Pedro-Graficos-Fique-de-olho.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-Gabriele-Pedro-Graficos-Solucao.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-gabriele-pedro-graficos-banner.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-gabriele-pedro-graficos-receita.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-gabriele-pedro-graficos-fique-de-olho.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-gabriele-pedro-graficos-solucao.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/en/case-mercadopago.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-Gabriele-Pedro-Mercado_pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-gabriele-pedro-mercado_pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-07.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/es/index.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Gabriele_Pedro_Product_Designer.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Mercado-Pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-B3.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Atlas.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Pesquisa-Estrategia.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Design-centrado-no-usuario.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/Entrega-com-contexto.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Yampi.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/UX-Vega_Feedback.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/gabriele_pedro_product_designer.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-mercado-pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-b3.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-atlas.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/pesquisa-estrategia.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/design-centrado-no-usuario.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/como-trabalho/entrega-com-contexto.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-yampi.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/case-images/ux-vega_feedback.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/es/case-atlas.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-03.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/Case-Atlas-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-03.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/case-atlas-05.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/es/case-b3.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/Case-B3-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Atlas/nps.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/B3/case-b3-04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/es/case-yampi.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-Gabriele-Pedro-Graficos-banner.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-Gabriele-Pedro-Graficos-receita.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-Gabriele-Pedro-Graficos-Fique-de-olho.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-Gabriele-Pedro-Graficos-Solucao.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-Gabriele-Pedro-Graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/01-gabriele-pedro-graficos-banner.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/02-gabriele-pedro-graficos-receita.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/03-gabriele-pedro-graficos-fique-de-olho.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/04-gabriele-pedro-graficos-solucao.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/05-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/06-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Yampi/07-gabriele-pedro-graficos-metricas-de-sucesso.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://gabrielepedro.com/es/case-mercadopago.html</loc>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-Gabriele-Pedro-Mercado_pago.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-Gabriele-Pedro-Case_Mercado-Pago-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/01-gabriele-pedro-mercado_pago.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://gabrielepedro.com/assets/images/Mercado-Pago/00-gabriele-pedro-case_mercado-pago-07.webp</image:loc></image:image>
   </url>
 </urlset>
